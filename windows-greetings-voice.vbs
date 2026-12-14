@@ -1,6 +1,6 @@
 ' windows-greetings-voice makes Windows greet you, tell the time and optionally check Outlook.
 '
-' Copyright (c) 2018, Mnheia <mnheia@gmail.com>
+' Copyright (c) 2018 Mnheia
 '
 ' This module is free software; you can redistribute it and/or modify it
 ' under the terms of GNU general public license (gpl) version 3.

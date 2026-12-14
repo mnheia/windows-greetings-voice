@@ -1,4 +1,4 @@
-Copyright (c) 2018, Mnheia <mnheia@gmail.com>
+Copyright (c) 2018 Mnheia
 
 # windows-greetings-voice
 windows-greetings-voice is a VBS script that makes Windows greet you, tells you the date and time, and can optionally check for unread messages in Microsoft Outlook.
